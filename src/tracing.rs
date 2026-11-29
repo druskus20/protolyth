@@ -1,6 +1,5 @@
-use tracing::level_filters::LevelFilter;
-
 pub fn setup_tracing(cli: &crate::cli::Args) {
+    use tracing::level_filters::LevelFilter;
     use tracing_subscriber::{
         EnvFilter, Layer, Registry, layer::SubscriberExt, util::SubscriberInitExt,
     };
