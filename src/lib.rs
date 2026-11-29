@@ -8,6 +8,9 @@ pub(crate) mod internal_prelude {
     pub use tracing::{debug, error, info, instrument, trace, warn};
 }
 
+#[allow(unused_imports)]
+use internal_prelude::*;
+
 pub fn hello_protolyth() {
     println!("Let's roll!")
 }
