@@ -1,8 +1,8 @@
 use clap::{Parser, Subcommand};
 
 #[derive(Parser, Debug)]
-#[command(name = "aaska")]
-#[command(about = "A static site generator", long_about = None)]
+#[command(name = "protolyth")]
+#[command(about = "Gives way to way cooler things", long_about = None)]
 pub struct Args {
     #[command(subcommand)]
     command: Command,
